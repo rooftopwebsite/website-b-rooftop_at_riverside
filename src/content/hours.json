@@ -1,7 +1,10 @@
 {
   "bar": {
     "monday": "closed",
-    "tuesday": "closed",
+    "tuesday": {
+      "open": "15:00",
+      "close": "21:00"
+    },
     "wednesday": {
       "open": "15:00",
       "close": "21:00"
@@ -25,7 +28,10 @@
   },
   "trucks": {
     "monday": "closed",
-    "tuesday": "closed",
+    "tuesday": {
+      "open": "16:00",
+      "close": "20:00"
+    },
     "wednesday": {
       "open": "16:00",
       "close": "20:00"

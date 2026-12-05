@@ -28,4 +28,4 @@ export function venueToday(): { readonly weekday: Weekday; readonly date: string
   return { weekday: map[label] ?? 0, date };
 }
 
-export const CLOSED_DAYS: readonly Weekday[] = [1, 2];
+export const CLOSED_DAYS: readonly Weekday[] = [1];
